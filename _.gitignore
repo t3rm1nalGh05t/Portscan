@@ -1,0 +1,19 @@
+# Compiled binary
+portscan
+
+# Object files
+*.o
+*.obj
+
+# Build directories
+build/
+bin/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
