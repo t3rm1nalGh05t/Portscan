@@ -80,7 +80,7 @@ authorized security assessments.
 
 ## Screenshot
 
-![portscan demo](screenshot.png)
+![portscan demo](Screenshot.png)
 
 ## License
 
