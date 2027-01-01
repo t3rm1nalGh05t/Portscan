@@ -78,6 +78,10 @@ authorized security assessments.
 - Banner grabbing on open ports
 - JSON/CSV output
 
+## Screenshot
+
+![portscan demo](screenshot.png)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
